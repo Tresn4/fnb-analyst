@@ -1,0 +1,6 @@
+﻿check,passed,detail
+Unique ReceiptNumber,True,"53,820 struk unik"
+NetSales + Tax = TotalAmount,True,"Toleransi 0,02"
+TotalItem = item rows per receipt,True,"61,973 baris item"
+All items match products,True,100.0% item cocok
+Item price sum matches positive receipts,True,"52,087 struk positif; 1,733 struk bernilai nol dikecualikan"
